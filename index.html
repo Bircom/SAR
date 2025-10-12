@@ -3,70 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Donate — BIRCOM Search & Rescue Foundation</title>
-  <meta name="description" content="Support BIRCOM Search & Rescue Foundation. Your donation funds training, equipment, and emergency response." />
+  <title>BIRCOM Search & Rescue Foundation</title>
+  <meta name="description" content="BIRCOM Search & Rescue Foundation — rapid response, community hubs, tech-enabled rescue and medical evacuation." />
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="data:;base64,iVBORw0KGgo=">
   <meta name="theme-color" content="#0b5a76">
-  <style>
-    /* minor page-specific tweaks that reuse your design tokens */
-    .page-hero {
-      padding: 40px 0 10px;
-    }
-    .bank-card {
-      display: grid;
-      gap: 8px;
-    }
-    .bank-card dl {
-      margin: 0;
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 10px 14px;
-      align-items: center;
-    }
-    .bank-card dt {
-      font-weight: 700;
-      color: var(--accent);
-    }
-    .inline-actions {
-      display: inline-flex;
-      gap: 8px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .tiny {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 8px;
-    }
-    .notice {
-      background: #fff;
-      border: 1px solid rgba(11,90,118,0.08);
-      border-radius: 12px;
-      padding: 12px 14px;
-      box-shadow: var(--shadow);
-      color: #0f1724;
-    }
-  </style>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-grid">
-      <a class="brand" href="index.html">
-        <svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <circle cx="24" cy="24" r="22" fill="#0b5a76"/>
-          <path d="M24 10 L30 24 L24 20 L18 24 Z" fill="#fff"/>
-        </svg>
+      <a class="brand" href="#">
+        <svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" fill="#0b5a76"/><path d="M24 10 L30 24 L24 20 L18 24 Z" fill="#fff"/></svg>
         <span class="brand-text">BIRCOM</span>
         <small class="brand-sub">Search & Rescue Foundation</small>
       </a>
 
       <nav class="main-nav" aria-label="Primary">
-        <a href="index.html#mission">Mission</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#how-it-works">How It Works</a>
-        <a href="index.html#get-involved">Get Involved</a>
-        <a class="donate-btn" href="#donate" aria-current="page">Donate</a>
+        <a href="#mission">Mission</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#get-involved">Get Involved</a>
+        <a class="donate-btn" href="#donate">Donate</a>
       </nav>
 
       <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu">
@@ -76,65 +33,121 @@
     </div>
 
     <div id="mobile-menu" class="mobile-menu" hidden>
-      <a href="index.html#mission">Mission</a>
-      <a href="index.html#services">Services</a>
-      <a href="index.html#how-it-works">How It Works</a>
-      <a href="index.html#get-involved">Get Involved</a>
-      <a class="donate-btn" href="#donate" aria-current="page">Donate</a>
+      <a href="#mission">Mission</a>
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#get-involved">Get Involved</a>
+      <a class="donate-btn" href="#donate">Donate</a>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1 style="color:var(--accent);margin:0 0 8px;">Support Our Life-Saving Work</h1>
-        <p class="lead">Your donation helps maintain equipment, train volunteers, and keep doors open for people in remote areas.</p>
+    <section class="hero" id="home" role="region" aria-label="Hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Rapid response for people in distress — anywhere, anytime.</h1>
+          <p class="lead">Technology-enabled search & rescue, community emergency hubs, and medical evacuation services across India — prioritising veterans, remote communities, and anyone in urgent need.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#get-involved">Become a Member</a>
+            <a class="btn ghost" href="#how-it-works">How We Work</a>
+          </div>
+
+          <ul class="trust-list" aria-hidden="true">
+            <li><strong>Air & Ground Evacuation</strong></li>
+            <li><strong>Community Hubs & Training</strong></li>
+            <li><strong>Personal Beacons & Secure App</strong></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="card">
+            <h3>We are working on 24/7 Emergency Line</h3>
+            <p class="big">We got our Non-profit license and permissions on 8th August 2025 and are getting organised as soon as possible.</p>
+            <p class="muted">We are working on Immediate coordination for rescue and medical evacuation</p>
+            <div class="pill-row">
+              <span class="pill">We are working on Helicopter Evac</span>
+              <span class="pill">We are working on Ambulance</span>
+              <span class="pill">We are working on Remote Tracking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mission" id="mission">
+      <h2>Our Mission</h2>
+      <p>To locate, stabilise and transport people in distress from hard-to-access areas to appropriate care facilities, using a blend of community networks, trained responders, and technology — while preserving privacy and dignity.</p>
+    </section>
+
+    <section class="container services" id="services" aria-label="Services">
+      <h2>What We Do</h2>
+      <div class="cards-grid">
+        <article class="feature">
+          <h3>Search & Rescue Operations</h3>
+          <p>Deploy trained teams with aerial and ground assets to reach and extract people from challenging environments.</p>
+        </article>
+        <article class="feature">
+          <h3>Community Emergency Hubs</h3>
+          <p>Local hubs offering first-response equipment, volunteers, and secure access to the Foundation’s platform.</p>
+        </article>
+        <article class="feature">
+          <h3>Personal Beacons & App</h3>
+          <p>Privacy-first personal beacons and mobile app for instant alerts, location sharing and medical info access.</p>
+        </article>
+        <article class="feature">
+          <h3>Training & Capacity Building</h3>
+          <p>Courses for volunteers and professionals: triage, rope rescue, air evacuation basics and incident command.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container how" id="how-it-works">
+      <h2>How It Works</h2>
+      <ol class="steps">
+        <li><strong>Alert</strong> — Activate the app or beacon to send an encrypted SOS to our coordination center.</li>
+        <li><strong>Locate</strong> — Real-time tracking and nearest hub/asset identification.</li>
+        <li><strong>Respond</strong> — Dispatch the right asset: volunteer team, ambulance, or helicopter.</li>
+        <li><strong>Transfer</strong> — Transport to the chosen medical facility and assist with claims & follow-up.</li>
+      </ol>
+    </section>
+
+    <section class="container get-involved" id="get-involved">
+      <h2>Get Involved</h2>
+      <div class="split">
+        <div>
+          <h3>Volunteer or Train</h3>
+          <p>Join our volunteer network or enrol in certified training programs to assist in operations and community preparedness.</p>
+          <a class="btn" href="#contact">Sign Up</a>
+        </div>
+        <div>
+          <h3>Corporate Partnerships & CSR</h3>
+          <p>Partner with us for CSR programs, equipment donations, or to sponsor community hubs.</p>
+          <a class="btn" href="#contact">Partner With Us</a>
+        </div>
       </div>
     </section>
 
     <section class="container donate" id="donate" aria-label="Donate">
-      <div class="notice" style="margin-bottom:16px;">
-        Prefer bank transfer? Use the verified details below. After transferring, you may email the receipt to
-        <a href="mailto:support@mail.bircom.in">support@mail.bircom.in</a> for an acknowledgement.
-      </div>
-
-      <div class="contact-card bank-card" role="group" aria-labelledby="bank-details-title">
-        <h2 id="bank-details-title" style="margin-top:0;">Bank Account Details</h2>
-        <dl>
-          <dt>Account Name</dt>
-          <dd>Bircom Search and Rescue Foundation</dd>
-
-          <dt>Account Number</dt>
-          <dd class="inline-actions">
-            <span id="acctNumber">50200111781921</span>
-            <button class="btn ghost" type="button" data-copy="#acctNumber" aria-label="Copy account number">Copy</button>
-          </dd>
-
-          <dt>IFSC Code</dt>
-          <dd class="inline-actions">
-            <span id="ifsc">HDFC0001292</span>
-            <button class="btn ghost" type="button" data-copy="#ifsc" aria-label="Copy IFSC code">Copy</button>
-          </dd>
-
-          <dt>Bank</dt>
-          <dd>HDFC Bank Ltd.</dd>
-
-          <dt>Branch</dt>
-          <dd>Shop No 8, B 127, Sector 41, Noida - 201303</dd>
-        </dl>
-        <p class="tiny">Please verify beneficiary name before confirming your transfer.</p>
-      </div>
-
-      <div style="height:14px"></div>
+      <h2>Support Our Work</h2>
+      <p>Your donation helps maintain equipment, train volunteers, and keep doors open for people in remote areas.</p>
 
       <div class="donate-row">
-        <!-- Keep a direct CTA for users who want to contact first -->
-        <a class="btn primary" href="index.html#contact">Contact Us About a Donation</a>
+        <a class="btn primary" href="#contact">Donate Now</a>
+      </div>
+
+      <!-- Added bank details block -->
+      <div class="contact-card" style="margin-top:14px;">
+        <h3 style="margin-top:0;">Bank Account Details</h3>
+        <p><strong>Account Name:</strong> Bircom Search and Rescue Foundation</p>
+        <p><strong>Account Number:</strong> 50200111781921</p>
+        <p><strong>IFSC Code:</strong> HDFC0001292</p>
+        <p><strong>Bank:</strong> HDFC Bank Ltd.</p>
+        <p><strong>Branch:</strong> Shop No 8, B 127, Sector 41 <br>Noida - 201303</p>
       </div>
     </section>
 
     <section class="container contact" id="contact" aria-label="Contact">
-      <h2>Contact</h2>
+      <h2>Contact & Subscribe</h2>
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Head Office</h3>
@@ -143,8 +156,18 @@
             Noida 201303, Uttar Pradesh, India
           </address>
           <p>Email: <a href="mailto:support@mail.bircom.in">support@mail.bircom.in</a></p>
-          <p>Phone: <a href="tel:+919805058737">+91 9805058737</a></p>
+          <p>Phone: +91 9805058737</p>
         </div>
+        <!-- This is a comment
+        <form class="subscribe" action="#" method="post" onsubmit="event.preventDefault(); alert('Thanks — subscription received!');">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your full name">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+          <label for="msg">Message (optional)</label>
+          <textarea id="msg" name="message" rows="3" placeholder="How you'd like to help"></textarea>
+          <button class="btn primary" type="submit">Subscribe</button>
+        </form> -->
       </div>
     </section>
   </main>
@@ -157,11 +180,16 @@
         <p class="muted">A registered non-profit focused on life-saving response across India.</p>
       </div>
       <div class="footer-links">
-        <a href="index.html#mission">Mission</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#get-involved">Get Involved</a>
+        <a href="#mission">Mission</a>
+        <a href="#services">Services</a>
+        <a href="#get-involved">Get Involved</a>
         <a href="#contact">Contact</a>
       </div>
+      <!-- This is a comment
+      <div class="social">
+        <p class="muted">Follow us</p>
+        <div class="icons" aria-hidden="true">[FB] [X] [IN]</div>
+      </div> -->
     </div>
 
     <div class="container copyright">
@@ -171,7 +199,7 @@
 
   <script>
     // Replace year
-    document.addEventListener('DOMContentLoaded', function(){
+    document.addEventListener('DOMContentLoaded', function(){ 
       document.querySelectorAll('footer .copyright small').forEach(function(el){
         el.innerHTML = el.innerHTML.replace('{year}', new Date().getFullYear());
       });
@@ -182,26 +210,14 @@
       btn.addEventListener('click', function(){
         const expanded = this.getAttribute('aria-expanded') === 'true';
         this.setAttribute('aria-expanded', String(!expanded));
-        menu.hidden = expanded;
-      });
-
-      // Copy buttons
-      document.querySelectorAll('[data-copy]').forEach(function(copyBtn){
-        copyBtn.addEventListener('click', function(){
-          const sel = this.getAttribute('data-copy');
-          const el = document.querySelector(sel);
-          if(!el) return;
-          const text = el.textContent.trim();
-          navigator.clipboard.writeText(text).then(() => {
-            const original = this.textContent;
-            this.textContent = 'Copied';
-            setTimeout(() => this.textContent = original, 1200);
-          }).catch(() => {
-            alert('Copy failed. Please copy manually: ' + text);
-          });
-        });
+        if(!expanded){
+          menu.hidden = false;
+        } else {
+          menu.hidden = true;
+        }
       });
     });
   </script>
 </body>
 </html>
+
