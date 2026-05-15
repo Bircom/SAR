@@ -4,7 +4,6 @@ import {
   CIN,
   DONATE_URL,
   SUPPORT_EMAIL,
-  bankSummary,
   contact,
   disclaimerSections,
   howSteps,
@@ -352,31 +351,9 @@ function SupportContent() {
           Donate on donate.bircom.in
         </a>
         <p className="muted">
-          Bank details, 80G tax information, and India / foreign donation instructions are on our
-          separate donation site (for banks and compliance agencies).
+          Bank details, Section 80G tax information, and India / foreign donation instructions are
+          on our separate donation site at donate.bircom.in (for banks and compliance agencies).
         </p>
-      </article>
-
-      <article className="info-card">
-        <h2>Bank account (summary)</h2>
-        <p>
-          <strong>Account name:</strong> {bankSummary.accountName}
-        </p>
-        <p>
-          <strong>Account number:</strong> {bankSummary.accountNumber}
-        </p>
-        <p>
-          <strong>IFSC:</strong> {bankSummary.ifsc}
-        </p>
-        <p>
-          <strong>Bank:</strong> {bankSummary.bank}
-        </p>
-        <p>
-          <strong>Branch:</strong> {bankSummary.branch}
-        </p>
-        <a className="text-action" href={DONATE_URL} rel="noopener noreferrer">
-          Full donation and tax details
-        </a>
       </article>
     </section>
   )

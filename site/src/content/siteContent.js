@@ -1,4 +1,4 @@
-export const DONATE_URL = 'https://donate.bircom.in/donate.html'
+export const DONATE_URL = 'https://donate.bircom.in/#donate'
 export const BIRCOM_IN_URL = 'https://bircom.in/'
 export const SUPPORT_EMAIL = 'support@mail.bircom.in'
 export const CIN = 'U88900UP2025NPL229680'
@@ -134,14 +134,6 @@ export const involveCards = [
     href: '#contact',
   },
 ]
-
-export const bankSummary = {
-  accountName: 'Bircom Search and Rescue Foundation',
-  accountNumber: '50200111781921',
-  ifsc: 'HDFC0001292',
-  bank: 'HDFC Bank Ltd.',
-  branch: 'Shop No 8, B 127, Sector 41, Noida - 201303',
-}
 
 export const contact = {
   officeLines: ['D 313, Ram Vihar, Sector 30', 'Noida 201303, Uttar Pradesh, India'],
