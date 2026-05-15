@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import {
-  BIRCOM_IN_DISCLAIMER_URL,
   BIRCOM_IN_URL,
   CIN,
   DONATE_URL,
@@ -170,11 +169,7 @@ function OperationsNotice({ onReadDisclaimer }) {
         <button className="text-action" onClick={onReadDisclaimer} type="button">
           full disclaimer
         </button>{' '}
-        (aligned with the{' '}
-        <a href={BIRCOM_IN_DISCLAIMER_URL} rel="noopener noreferrer">
-          Bircom.in safety disclaimer
-        </a>
-        ) and understand that we are <strong>not</strong> an emergency or rescue service.
+        and understand that we are <strong>not</strong> an emergency or rescue service.
       </p>
     </article>
   )
@@ -295,13 +290,7 @@ function InvolveContent({ onNavigate }) {
 function DisclaimerContent() {
   return (
     <section className="content-stack">
-      <p className="muted center-note">
-        Wording aligned with the{' '}
-        <a href={BIRCOM_IN_DISCLAIMER_URL} rel="noopener noreferrer">
-          Bircom.in safety disclaimer
-        </a>
-        . Last updated: 15 May 2026.
-      </p>
+      <p className="muted center-note">Last updated: 15 May 2026.</p>
       {disclaimerSections.map((section) => (
         <article
           className={section.warning ? 'info-card warning' : 'info-card'}

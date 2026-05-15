@@ -1,6 +1,5 @@
 export const DONATE_URL = 'https://donate.bircom.in/donate.html'
 export const BIRCOM_IN_URL = 'https://bircom.in/'
-export const BIRCOM_IN_DISCLAIMER_URL = 'https://bircom.in/#disclaimer'
 export const SUPPORT_EMAIL = 'support@mail.bircom.in'
 export const CIN = 'U88900UP2025NPL229680'
 
