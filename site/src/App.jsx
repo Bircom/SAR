@@ -63,7 +63,7 @@ function App() {
         </button>
 
         <a className="brand" href="#home" onClick={() => choosePage('home')}>
-          <img src="/Bircom_SAR_F_Logo.png" alt="Bircom Search and Rescue Foundation" />
+          <img src="/Bircom_SAR_F_Logo.png" alt="Jodidaar Youth Foundation (formerly Bircom SAR Foundation)" />
           <span>
             <strong>JODIDAAR</strong>
             <small>Youth Foundation</small>

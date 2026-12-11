@@ -1,4 +1,4 @@
-# SAR — Bircom Search and Rescue Foundation
+# SAR — Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation)
 
 Mobile-first React website for [sar.bircom.in](https://sar.bircom.in/).
 

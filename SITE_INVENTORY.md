@@ -1,4 +1,4 @@
-# BIRCOM SAR site — content inventory & rebuild notes
+# Jodidaar Youth Foundation (formerly BIRCOM SAR) site — content inventory & rebuild notes
 
 **Recorded:** 2026-05-15 (updated with operations-status, disclaimer policy, donate URL architecture)  
 **Purpose:** Master record of all public content, legal disclaimers, and intentions before React/mobile-first rebuild (same approach as other bircom.insight sites).
@@ -9,7 +9,7 @@
 
 ### Primary message (must appear at the very beginning of every page view)
 
-**Bircom Search and Rescue Foundation has not commenced operational services.** We are still in the process of setting ourselves up — organising governance, permissions, funding, equipment, volunteers, and systems. **Nothing on this site should be read as a promise that rescue, evacuation, coordination, or emergency response is available today.**
+**Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) has not commenced operational services.** We are still in the process of setting ourselves up — organising governance, permissions, funding, equipment, volunteers, and systems. **Nothing on this site should be read as a promise that rescue, evacuation, coordination, or emergency response is available today.**
 
 Descriptions of mission, services, “how it works,” hubs, apps, beacons, training, and similar content are **statements of intention and planned direction only**. They describe what we hope to build and offer **once** operations begin; they are **not** descriptions of live capabilities unless and until we publish a separate notice that specific services have started.
 
@@ -18,7 +18,7 @@ Descriptions of mission, services, “how it works,” hubs, apps, beacons, trai
 The Foundation also supports community learning through [bircom.in](https://bircom.in/) (paragliding / Meshtastic / LoRa in Bir). That site’s safety disclaimer applies there. **This SAR site uses the same underlying legal posture**, adapted for the Foundation’s own website:
 
 - **Reference:** [bircom.in — safety disclaimer](https://bircom.in/#disclaimer) (wording source; last updated there **11 May 2026**).
-- **Shared principle:** Bircom.in, Bircom, and Bircom Search and Rescue Foundation are **not** an emergency response service, rescue agency, air-traffic authority, aviation regulator, or medical service, and **do not guarantee rescue**.
+- **Shared principle:** Bircom.in, Bircom, and Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) are **not** an emergency response service, rescue agency, air-traffic authority, aviation regulator, or medical service, and **do not guarantee rescue**.
 - **SAR-specific addition:** On **sar.bircom.in**, we additionally state that **operational SAR services have not started**; the site is for transparency about our non-profit status, plans, and how to contact or support us during setup.
 
 ### Full disclaimer text (for sar.bircom.in — implement on site & in React rebuild)
@@ -27,11 +27,11 @@ Use the block below (or equivalent UI) on the live site. Wording is aligned with
 
 #### 1. Pre-operational status (SAR site — lead section)
 
-Bircom Search and Rescue Foundation is a Section 8 non-profit company registered in India (CIN U88900UP2025NPL229680). We received our non-profit licence and related permissions on **8 August 2025** and are still organising. **Our search-and-rescue, evacuation, coordination, and related operational services have not commenced.** This website describes our aims and preparation only. Do not rely on this site or the Foundation for emergency help until we announce that specific services are operational.
+Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) is a Section 8 non-profit company registered in India (CIN U88900UP2025NPL229680). We received our non-profit licence and related permissions on **8 August 2025** and are still organising. **Our search-and-rescue, evacuation, coordination, and related operational services have not commenced.** This website describes our aims and preparation only. Do not rely on this site or the Foundation for emergency help until we announce that specific services are operational.
 
 #### 2. Not an emergency or rescue service (from bircom.in disclaimer)
 
-Bircom Search and Rescue Foundation, Bircom, and bircom.in are not an emergency response service, rescue agency, air-traffic authority, aviation regulator, medical service, or guarantee of rescue. **In an emergency, contact official emergency services, local authorities, and your established rescue contacts immediately.** Do not wait for or depend on the Foundation, this website, or any community network.
+Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), Bircom, and bircom.in are not an emergency response service, rescue agency, air-traffic authority, aviation regulator, medical service, or guarantee of rescue. **In an emergency, contact official emergency services, local authorities, and your established rescue contacts immediately.** Do not wait for or depend on the Foundation, this website, or any community network.
 
 #### 3. Intended services are not yet offered
 
@@ -53,15 +53,15 @@ Any mention of 24/7 lines, helicopter evacuation, ambulances, remote tracking, c
 
 #### 6. Third-party tools and links
 
-Meshtastic, Meshtastic.org, device manufacturers, firmware, apps, maps, trackers, hosting services, banks, and external websites are independent third-party systems. Bircom Search and Rescue Foundation does not control or warrant them and is not responsible for their content, availability, performance, security, updates, or errors.
+Meshtastic, Meshtastic.org, device manufacturers, firmware, apps, maps, trackers, hosting services, banks, and external websites are independent third-party systems. Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) does not control or warrant them and is not responsible for their content, availability, performance, security, updates, or errors.
 
 #### 7. No duty to monitor
 
-Nothing on this site creates a duty or obligation for Bircom Search and Rescue Foundation, bircom.in, or any community participant to monitor flights, messages, locations, tracker data, devices, relays, emergencies, distress calls, or rescue operations.
+Nothing on this site creates a duty or obligation for Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), bircom.in, or any community participant to monitor flights, messages, locations, tracker data, devices, relays, emergencies, distress calls, or rescue operations.
 
 #### 8. Limitation of liability
 
-To the fullest extent permitted by applicable law, Bircom Search and Rescue Foundation, bircom.in, Bircom, its directors, members, volunteers, contributors, donors, supporters, and community participants shall not be liable for any injury, death, loss, damage, claim, delay, failed communication, failed or delayed rescue, inaccurate location, data error, device failure, network failure, reliance on information, or use or inability to use any tool, link, device, software, tracker, or community network mentioned on or linked from this site.
+To the fullest extent permitted by applicable law, Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), bircom.in, Bircom, its directors, members, volunteers, contributors, donors, supporters, and community participants shall not be liable for any injury, death, loss, damage, claim, delay, failed communication, failed or delayed rescue, inaccurate location, data error, device failure, network failure, reliance on information, or use or inability to use any tool, link, device, software, tracker, or community network mentioned on or linked from this site.
 
 Nothing in this disclaimer is intended to exclude liability where such exclusion is not permitted by law.
 
@@ -108,9 +108,9 @@ Nothing in this disclaimer is intended to exclude liability where such exclusion
 
 | Field | Value |
 |--------|--------|
-| Legal / display name | BIRCOM Search & Rescue Foundation |
-| Short brand | BIRCOM |
-| Tagline (header) | Search & Rescue Foundation |
+| Legal / display name | Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) |
+| Short brand | Jodidaar |
+| Tagline (header) | Youth Foundation |
 | CIN | U88900UP2025NPL229680 |
 | Non-profit status | License and permissions received **8 August 2025** (per hero card) |
 | Focus | Life-saving response across India; registered non-profit |
@@ -131,7 +131,7 @@ Nothing in this disclaimer is intended to exclude liability where such exclusion
 
 | Field | Value |
 |--------|--------|
-| Account name | Bircom Search and Rescue Foundation |
+| Account name | Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) |
 | Account number | 50200111781921 |
 | IFSC | HDFC0001292 |
 | Bank | HDFC Bank Ltd. |
@@ -163,8 +163,8 @@ Footer links: Mission, Services, Get Involved, Contact
 
 ### Meta
 
-- **Title:** BIRCOM Search & Rescue Foundation
-- **Description:** BIRCOM Search & Rescue Foundation — rapid response, community hubs, tech-enabled rescue and medical evacuation.
+- **Title:** Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation)
+- **Description:** Jodidaar Youth Foundation — rapid response, community hubs, tech-enabled rescue and medical evacuation.
 - **Theme color:** `#0b5a76`
 
 ### Notice banner (`#notice` — first in `<main>`)
@@ -230,7 +230,7 @@ Full section on site — eight subsections (pre-operational, not emergency servi
 
 ### Footer
 
-- Copyright: © {year} BIRCOM SEARCH AND RESCUE FOUNDATION — All rights reserved.
+- Copyright: © {year} Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) — All rights reserved.
 - Social block **commented out** (FB / X / IN placeholders)
 
 ---
@@ -272,7 +272,7 @@ Logo: inline SVG circle `#0b5a76` with white chevron/arrow mark.
 | `index.html` | Full marketing site |
 | `style.css` | Layout, responsive, components |
 | `CNAME` | `sar.bircom.in` |
-| `README.md` | “SAR — Base Website for the Bircom Search and Rescue Foundation” |
+| `README.md` | “SAR — Base Website for the Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation)” |
 
 ---
 
