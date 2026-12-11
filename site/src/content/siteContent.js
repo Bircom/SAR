@@ -7,7 +7,7 @@ export const pages = [
   {
     id: 'home',
     label: 'Home',
-    eyebrow: 'Bircom SAR',
+    eyebrow: 'Jodidaar Youth Foundation',
     title: 'Rapid response for people in distress — anywhere, anytime.',
     summary:
       'Technology-enabled search and rescue, community emergency hubs, and medical evacuation across India — planned direction while we prepare to commence operations.',
@@ -145,13 +145,13 @@ export const disclaimerSections = [
     title: 'Pre-operational status',
     warning: true,
     paragraphs: [
-      `Bircom Search and Rescue Foundation is a Section 8 non-profit company registered in India (CIN ${CIN}). We received our non-profit licence and related permissions on 8 August 2025 and are still organising. Our search-and-rescue, evacuation, coordination, and related operational services have not commenced. This website describes our aims and preparation only.`,
+      `Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) is a Section 8 non-profit company registered in India (CIN ${CIN}). The name change took effect on 1 December 2026. We received our non-profit licence and related permissions on 8 August 2025 and are still organising. Our search-and-rescue, evacuation, coordination, and related operational services have not commenced. This website describes our aims and preparation only.`,
     ],
   },
   {
     title: 'Not an emergency or rescue service',
     paragraphs: [
-      'Bircom Search and Rescue Foundation, Bircom, and bircom.in are not an emergency response service, rescue agency, air-traffic authority, aviation regulator, medical service, or guarantee of rescue. In an emergency, contact official emergency services, local authorities, and your established rescue contacts immediately. Do not wait for or depend on the Foundation, this website, or any community network.',
+      'Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), Bircom, and bircom.in are not an emergency response service, rescue agency, air-traffic authority, aviation regulator, medical service, or guarantee of rescue. In an emergency, contact official emergency services, local authorities, and your established rescue contacts immediately. Do not wait for or depend on the Foundation, this website, or any community network.',
     ],
   },
   {
@@ -181,20 +181,20 @@ export const disclaimerSections = [
   {
     title: 'Third-party tools and links',
     paragraphs: [
-      'Meshtastic, Meshtastic.org, device manufacturers, firmware, apps, maps, trackers, hosting services, banks, and external websites are independent third-party systems. Bircom Search and Rescue Foundation does not control or warrant them and is not responsible for their content, availability, performance, security, updates, or errors.',
+      'Meshtastic, Meshtastic.org, device manufacturers, firmware, apps, maps, trackers, hosting services, banks, and external websites are independent third-party systems. Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) does not control or warrant them and is not responsible for their content, availability, performance, security, updates, or errors.',
     ],
   },
   {
     title: 'No duty to monitor',
     paragraphs: [
-      'Nothing on this site creates a duty or obligation for Bircom Search and Rescue Foundation, bircom.in, or any community participant to monitor flights, messages, locations, tracker data, devices, relays, emergencies, distress calls, or rescue operations.',
+      'Nothing on this site creates a duty or obligation for Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), bircom.in, or any community participant to monitor flights, messages, locations, tracker data, devices, relays, emergencies, distress calls, or rescue operations.',
     ],
   },
   {
     title: 'Limitation of liability',
     warning: true,
     paragraphs: [
-      'To the fullest extent permitted by applicable law, Bircom Search and Rescue Foundation, bircom.in, Bircom, its directors, members, volunteers, contributors, donors, supporters, and community participants shall not be liable for any injury, death, loss, damage, claim, delay, failed communication, failed or delayed rescue, inaccurate location, data error, device failure, network failure, reliance on information, or use or inability to use any tool, link, device, software, tracker, or community network mentioned on or linked from this site.',
+      'To the fullest extent permitted by applicable law, Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation), bircom.in, Bircom, its directors, members, volunteers, contributors, donors, supporters, and community participants shall not be liable for any injury, death, loss, damage, claim, delay, failed communication, failed or delayed rescue, inaccurate location, data error, device failure, network failure, reliance on information, or use or inability to use any tool, link, device, software, tracker, or community network mentioned on or linked from this site.',
       'Nothing in this disclaimer is intended to exclude liability where such exclusion is not permitted by law.',
     ],
   },

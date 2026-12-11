@@ -65,8 +65,8 @@ function App() {
         <a className="brand" href="#home" onClick={() => choosePage('home')}>
           <img src="/Bircom_SAR_F_Logo.png" alt="Bircom Search and Rescue Foundation" />
           <span>
-            <strong>BIRCOM</strong>
-            <small>Search and Rescue Foundation</small>
+            <strong>JODIDAAR</strong>
+            <small>Youth Foundation</small>
           </span>
         </a>
       </header>
@@ -137,7 +137,7 @@ function App() {
       </section>
 
       <footer>
-        <p>© {new Date().getFullYear()} Bircom Search and Rescue Foundation</p>
+        <p>© {new Date().getFullYear()} Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation)</p>
         <p>CIN {CIN}</p>
         <p className="footer-note">
           Operational search and rescue services have not commenced. This site describes our
@@ -153,7 +153,7 @@ function OperationsNotice({ onReadDisclaimer }) {
     <article className="info-card warning wide-card operations-notice" role="alert">
       <h2>Important: we have not started operations yet</h2>
       <p>
-        <strong>Bircom Search and Rescue Foundation has not commenced operational services.</strong>{' '}
+        <strong>Jodidaar Youth Foundation (formerly Bircom Search and Rescue Foundation) has not commenced operational services.</strong>{' '}
         We are still setting ourselves up — organising governance, permissions, funding,
         equipment, volunteers, and systems.
       </p>
